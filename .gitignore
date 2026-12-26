@@ -1,0 +1,23 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Temp & rendered media (keep papercraft skill's bundled gallery clips!)
+_tmp_*
+*.tmp
+*.log
+*.mp4
+!skills/papercraft/**/*.mp4
+*.wav
+*.flac
+*.mp3
+out/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

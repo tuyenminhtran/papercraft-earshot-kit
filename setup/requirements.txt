@@ -1,0 +1,8 @@
+# Install earshot from GitHub (DO NOT use PyPI `earshot` — different package!)
+earshot @ https://github.com/Leonxlnx/earshot/archive/refs/heads/main.zip
+playwright>=1.50
+numpy>=2.0
+pillow>=11.0
+scipy>=1.14
+soundfile>=0.12
+soxr>=0.5

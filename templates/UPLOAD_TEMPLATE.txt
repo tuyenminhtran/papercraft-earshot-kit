@@ -1,0 +1,39 @@
+========================================
+<CHANNEL NAME> — EPISODE XX: <TOPIC>
+========================================
+
+[TITLE — Pick 1]
+Option 1 (Recommended — curiosity/contrast hook):
+<Strong honest hook under 65 chars>
+
+Option 2 (Myth-bust / twist):
+<Contrarian question or debunk>
+
+Option 3 (Short & punchy):
+<Short hook> #Shorts
+
+
+[YOUTUBE SHORTS DESCRIPTION]
+<2-line strong hook matching the first 5 seconds of the video.>
+
+<1 short line explaining the craft/visual.>
+
+Sources:
+• <Author / Year / Title / Journal / DOI or official URL>
+• <Source 2>
+
+#history #engineering #architecture #science #papercraft #shorts
+
+
+[TIKTOK CAPTION]
+<1 punchy hook sentence + question ending with 👇> #history #engineering #funfacts #papercraft
+
+
+[PINNED COMMENT — Boosts replays & replies]
+<Debate or curiosity question asking viewers to pick a side or suggest the next episode>
+
+
+[UPLOAD CHECKLIST]
+- Video: <name>_65s_final_vo.mp4
+- Captions (CC): <name>_en.srt (default EN slot) + <name>_vi.srt (Studio -> Subtitles -> Add language -> Vietnamese)
+- Cover / Thumbnail: thumb_<name>.jpg
